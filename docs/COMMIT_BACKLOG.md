@@ -45,7 +45,7 @@ cover's "February 2025 – July 2025"; see D1.
 
 ### A. Make the repo legible
 
-- [ ] **A1 — Write the real `README.md`.** Replace the one-line stub with: what the repo is
+- [x] **A1 — Write the real `README.md`.** Replace the one-line stub with: what the repo is
       (course, institution, submitted lab record), the 10-program table above (topic, which file
       holds it, tools used), the stack actually shown in the record (MongoDB/Atlas, Cassandra 4.1.4
       via cqlsh, Hadoop HDFS/YARN, Java MapReduce, Scala/Spark shell), and a note that the repo
@@ -90,3 +90,4 @@ cover's "February 2025 – July 2025"; see D1.
 Append one line per commit: `YYYY-MM-DD - <item> - <commit subject>`.
 
 - 2026-10-30 - setup - docs: add audit-based commit backlog
+- 2026-11-25 - A1 - docs: write real README for the BDA lab record
