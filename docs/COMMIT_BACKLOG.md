@@ -51,7 +51,7 @@ cover's "February 2025 – July 2025"; see D1.
       via cqlsh, Hadoop HDFS/YARN, Java MapReduce, Scala/Spark shell), and a note that the repo
       holds write-ups rather than runnable source. Re-read the record before writing so each tool
       and version named is one the documents show.
-- [ ] **A2 — Per-lab notes in `docs/LABS.md`.** For each program: the question set (copy the
+- [x] **A2 — Per-lab notes in `docs/LABS.md`.** For each program: the question set (copy the
       assignment wording from the record's index), what the submitted output demonstrates, and any
       commands/concepts it uses. Only describe image-only labs (3, 6, 10) after viewing the images.
 - [ ] **A3 — Reproduction notes in `docs/RUNNING.md`.** How a reader would re-create each
@@ -91,3 +91,4 @@ Append one line per commit: `YYYY-MM-DD - <item> - <commit subject>`.
 
 - 2026-10-30 - setup - docs: add audit-based commit backlog
 - 2026-11-25 - A1 - docs: write real README for the BDA lab record
+- 2026-12-21 - A2 - docs: add per-lab notes in docs/LABS.md
